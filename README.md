@@ -1,5 +1,7 @@
 # ChronosLearn — Cognitive Assignment Scheduler
 
+**Live App:** https://ziyuey-um.github.io/schedule_optimizer/
+
 A cognitive-science-driven weekly & semester assignment scheduler for students. Given **classes** (with ordered difficulty and recurring 3-month semester schedules), **assignments** (`homework`, `exam`, `presentation` with uncertain delivery dates and per-task splittability), and **limited study blocks**, it computes the optimal completion sequence to jointly:
 
 1. **Maximize memory consolidation** (prioritizing Exams & Presentations and long-term semester retention)

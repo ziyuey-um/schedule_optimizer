@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ziyuey-um.github.io/schedule_optimizer/sitemap.xml
