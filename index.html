@@ -7,12 +7,16 @@
       name="google-site-verification"
       content="AbpmBry2OtXmsim5TNqoLxhee_OZuvB3jh9txV35RM4"
     />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0b1020" />
     <title>ChronosLearn — Cognitive Assignment Scheduler</title>
     <meta
       name="description"
       content="Cognitive-science-driven student assignment scheduler optimizing memory consolidation (FSRS forgetting curve & spacing effect), presentation warm-up, and total completion time."
     />
     <link rel="canonical" href="https://ziyuey-um.github.io/schedule_optimizer/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./site.webmanifest" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="ChronosLearn" />
     <meta property="og:title" content="ChronosLearn — Cognitive Assignment Scheduler" />
@@ -21,15 +25,77 @@
       content="Optimize your weekly and semester study schedule using FSRS memory retention, spacing effects, and circadian fatigue modeling."
     />
     <meta property="og:url" content="https://ziyuey-um.github.io/schedule_optimizer/" />
-    <meta name="twitter:card" content="summary" />
+    <meta
+      property="og:image"
+      content="https://ziyuey-um.github.io/schedule_optimizer/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="ChronosLearn — Cognitive Assignment Scheduler with FSRS Retention Curve"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="ChronosLearn — Cognitive Assignment Scheduler" />
     <meta
       name="twitter:description"
       content="Cognitive-science-driven student assignment scheduler optimizing memory consolidation, presentation warm-up, and completion time."
     />
+    <meta
+      name="twitter:image"
+      content="https://ziyuey-um.github.io/schedule_optimizer/og-image.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="ChronosLearn — Cognitive Assignment Scheduler with FSRS Retention Curve"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "ChronosLearn — Cognitive Assignment Scheduler",
+        "alternateName": "ChronosLearn",
+        "url": "https://ziyuey-um.github.io/schedule_optimizer/",
+        "image": "https://ziyuey-um.github.io/schedule_optimizer/og-image.png",
+        "description": "Cognitive-science-driven student assignment scheduler optimizing memory consolidation (FSRS forgetting curve and Cepeda spacing effect), presentation warm-up, and total completion time.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Ziyue Yang",
+          "url": "https://github.com/ziyuey-um"
+        },
+        "codeRepository": "https://github.com/ziyuey-um/schedule_optimizer"
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main style="max-width:760px;margin:48px auto;padding:0 24px;font-family:system-ui,sans-serif;color:#e6ecf8;background:#0b1020;">
+        <h1>ChronosLearn — Cognitive Assignment Scheduler</h1>
+        <p>
+          A cognitive-science-driven weekly and semester study planner for students. Given your
+          classes, homework, exams, and presentations (including uncertain delivery dates), ChronosLearn
+          computes the optimal completion sequence across available study blocks.
+        </p>
+        <ul>
+          <li><strong>FSRS Power-Law Forgetting Curve:</strong> Models recall decay and prioritizes high-retention exam and presentation review.</li>
+          <li><strong>Cepeda Spacing Effect &amp; Sleep Consolidation:</strong> Schedules multi-session study lags across nocturnal sleep boundaries.</li>
+          <li><strong>Circadian &amp; Ultradian Fatigue Modeling:</strong> Accounts for peak cognitive hours, daily deep-work limits, and task-switching costs.</li>
+          <li><strong>Presentation Warm-Up Optimization:</strong> Minimizes re-familiarization time across candidate presentation dates.</li>
+        </ul>
+        <noscript>
+          <p>Please enable JavaScript in your browser to run the interactive ChronosLearn scheduler.</p>
+        </noscript>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -1,0 +1,17 @@
+{
+  "name": "ChronosLearn — Cognitive Assignment Scheduler",
+  "short_name": "ChronosLearn",
+  "description": "Cognitive-science-driven student assignment scheduler optimizing memory consolidation, presentation warm-up, and total completion time.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
